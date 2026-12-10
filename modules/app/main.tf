@@ -11,7 +11,7 @@ resource "azurerm_service_plan" "this" {
   location            = var.location
   resource_group_name = var.resource_group_name
   os_type             = "Linux"
-  sku_name            = "F1"
+  sku_name            = "B1"
 }
 
 resource "azurerm_linux_web_app" "this" {
@@ -19,7 +19,7 @@ resource "azurerm_linux_web_app" "this" {
   location                  = var.location
   resource_group_name       = var.resource_group_name
   service_plan_id           = azurerm_service_plan.this.id
- #virtual_network_subnet_id = var.subnet_id
+  virtual_network_subnet_id = var.subnet_id
   https_only                = true
 
   site_config {
