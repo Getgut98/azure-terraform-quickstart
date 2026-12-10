@@ -1,5 +1,5 @@
 output "default_hostname" {
-  value = "https://${azurerm_linux_web_app.this.default_hostname}"
+  value = azurerm_storage_account.app.primary_web_endpoint
 }
 
 output "log_analytics_workspace_id" {
