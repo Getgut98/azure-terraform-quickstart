@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Azure Infrastructure with Terraform & GitHub Actions
 
 Modular Terraform (`azurerm` v4.x) deployment on Azure using remote state in Azure Blob Storage and keyless authentication via Microsoft Entra ID OIDC.
